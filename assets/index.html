@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html lang="pl"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<title>Kroniki Mocy</title><link rel="stylesheet" href="style.css"></head>
+<body>
+<canvas id="cv"></canvas>
+<div id="hud" class="hide">
+  <div class="top"><button class="btn sq" id="bPause" aria-label="Pauza">❚❚</button><div class="goal"><b id="gTitle"></b><span id="gText"></span></div><button class="btn sq bSound" aria-label="Dźwięk"></button></div>
+  <div class="counts"><span id="cFoes"></span><span id="cItems"></span><span id="cKeys"></span><span id="cShield"></span></div>
+  <div id="toast"></div><button class="btn big hide" id="bFinish">Zakończ misję ➜</button>
+</div>
+<div id="screen"></div>
+<div id="modal" class="hide"></div>
+<script src="levels.js"></script><script src="art.js"></script><script src="game.js"></script>
+</body></html>
